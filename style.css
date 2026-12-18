@@ -1,0 +1,40 @@
+body {
+    background-color: #f2f2f2;
+    color: #333553;
+}
+.main {
+    max-width: 1080 px;
+    margin: 10% auto ;
+    text-align: center;
+}
+.main-title {
+    font-size: 54px;
+    line-height: 1;
+    font-weight: 500px;
+} 
+button {
+    font-size: 24px;
+    font-weight: 400px;
+    margin-top: 90px;
+    padding: 20px;
+    background-color: #cfdbd5;
+    color: #242423;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #333533;
+    color: #f5cd5c;
+}
+.quote-row {
+    padding: 32px 92px;
+    text-align: center;
+    block-size: 100%;
+    display: flex;
+    align-items: center;
+    transition: transform 0.5s ease;
+}
+.show {
+    opacity: 1;
+    transition: transform 0.5s ease;
+}
