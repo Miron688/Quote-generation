@@ -19,7 +19,7 @@ let secondParteQuote = [
 ]
 function generationQuote() {
     console.log('Создать цитату')
-    // Функция 1. Возвращает случайный элемент  из массива с цитатой
+    // Функция 1. Возвращает случайный элемент  из массивма с цитатой
     function getRandomElement(arr, endInex) {
         return  arr[Math.floor(Math.random() * endInex)]
     }
